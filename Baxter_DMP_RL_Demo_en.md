@@ -47,6 +47,7 @@ So far this package has been tested on **ROS indigo** powered by Ubuntu 14.04 on
 <a name="Video"></a>
 ### 2 Video
 ***
+<a href=https://www.youtube.com/embed/SEYtoCJVFVo><img src="https://github.com/Dennis-BIRL-GDUT/baxter_DMP_RL/blob/master/image/exprement.png" /></a>
 [Youtube video link](https://www.youtube.com/embed/SEYtoCJVFVo)
 <br />
 
