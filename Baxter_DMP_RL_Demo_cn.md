@@ -1,7 +1,7 @@
 <a name="Top"></a>
 [\<< 返回主页](https://github.com/Dennis-BIRL-GDUT/baxter_DMP_RL/wiki)
 
-[EN](https://github.com/Dennis-BIRL-GDUT/baxter_DMP_RL/wiki/Baxter-DMP-RL-Demo-en) | 中文
+[EN](https://github.com/birlrobotics/birl_baxter_demos/wiki/Baxter_DMP_RL_Demo_en) | 中文
 
 # 示例 - Baxter抓取DMP轨迹强化学习
 ![exprement_image](https://github.com/Dennis-BIRL-GDUT/baxter_DMP_RL/blob/master/image/exprement.png)
