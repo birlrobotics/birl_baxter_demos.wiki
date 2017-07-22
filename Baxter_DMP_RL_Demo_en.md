@@ -1,7 +1,7 @@
 <a name="Top"></a>
 [\<< back to Mainpage](https://github.com/Dennis-BIRL-GDUT/baxter_DMP_RL/wiki)
 
-EN | [中文](https://github.com/Dennis-BIRL-GDUT/baxter_DMP_RL/wiki/Baxter-DMP-RL-Demo-cn)
+EN | [中文](https://github.com/birlrobotics/birl_baxter_demos/wiki/Baxter_DMP_RL_Demo_cn)
 
 ## Demo: Baxter pick project which uses DMP trajectory and reinforcement learning.
 ![exprement_image](https://github.com/Dennis-BIRL-GDUT/baxter_DMP_RL/blob/master/image/exprement.png)
