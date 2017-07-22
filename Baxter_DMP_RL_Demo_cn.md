@@ -48,10 +48,8 @@
 <a name="Video"></a>
 ### 2 视频
 ***
-<video id="video" controls="" preload="none" poster="https://github.com/Dennis-BIRL-GDUT/baxter_DMP_RL/blob/master/image/exprement.png">
-      <source id="mp4" src="http://media.w3.org/2010/05/sintel/trailer.mp4" type="video/mp4">
-      <p>你的网页无法支持HTML5视频元素.</p>
-    </video>
+<a href=https://www.youtube.com/embed/SEYtoCJVFVo><img src="https://github.com/Dennis-BIRL-GDUT/baxter_DMP_RL/blob/master/image/exprement.png" /></a>
+[Youtube video link](https://www.youtube.com/embed/SEYtoCJVFVo)
 <br />
 
 <a name="Quickstart"></a>
