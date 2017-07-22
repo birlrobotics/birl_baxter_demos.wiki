@@ -47,7 +47,7 @@ So far this package has been tested on **ROS indigo** powered by Ubuntu 14.04 on
 <a name="Video"></a>
 ### 2 Video
 ***
-<iframe width="560" height="315" src="https://www.youtube.com/embed/SEYtoCJVFVo" frameborder="0" allowfullscreen></iframe>
+[Youtube video link](https://www.youtube.com/embed/SEYtoCJVFVo)
 <br />
 
 <a name="Quickstart"></a>
